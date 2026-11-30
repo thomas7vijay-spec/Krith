@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "artifacts": {
+    "krith.faiss": "9f39ffb57d30e41f6708fd80cdd4a90d625b689a4745c25d2a505ba22cb6cef2",
+    "embedded_chunks.pkl": "97dd627f9d0a57da47bc40e2414d29cf90a238e24596bfd7a06616dd5892f0d1"
+  }
+}

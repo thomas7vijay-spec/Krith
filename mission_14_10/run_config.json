@@ -1,0 +1,11 @@
+﻿{
+    "reranker_model":  "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "reranker_snapshot":  "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+    "expected_embedding_dimension":  384,
+    "embedding_snapshot":  "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "embedding_path":  "C:\\Users\\Thomas Vijay\\.cache\\huggingface\\hub\\models--sentence-transformers--all-MiniLM-L6-v2\\snapshots\\1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "local_files_only":  true,
+    "expected_vector_count":  3398,
+    "reranker_path":  "C:\\Users\\Thomas Vijay\\.cache\\huggingface\\hub\\models--cross-encoder--ms-marco-MiniLM-L-6-v2\\snapshots\\233902d25c440f23af6f7d6e94d2946bac0bee0a",
+    "embedding_model":  "sentence-transformers/all-MiniLM-L6-v2"
+}
